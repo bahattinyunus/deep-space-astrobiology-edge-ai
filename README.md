@@ -1,8 +1,5 @@
 # 🌌 AstroBio-Edge-Architecture: Hükümranlık Katmanı (v0.5.1)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![AstroBio-Edge Banner](assets/banner.png)
 
 [![Sürüm: v0.5.1](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v0.5.0%20H%C3%BCk%C3%BCmranl%C4%B1k-blueviolet.svg)](#)
